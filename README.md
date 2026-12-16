@@ -1,6 +1,6 @@
 # Portfolio
 
-I design and run a production multi-tenant SaaS — Postgres, Bun, TypeScript, self-hosted —
+I designed and ran a production multi-tenant SaaS — Postgres, Bun, TypeScript, self-hosted —
 and these are cuts of it. Each directory is its own repository and stands on its own.
 
 I take subcontracted backend and infrastructure work from design-led agencies in DACH
@@ -17,7 +17,7 @@ compliance automation or AI features running in production without an in-house t
 | 6 | [**Entitlements & feature gating**](https://github.com/paakaer/cut-06-entitlements) | Per-tenant flags a billing tier seeds but does not govern, and a test that no flag ships unread. |
 | 7 | [**Observability on Bun**](https://github.com/paakaer/cut-07-observability) | OpenTelemetry against a runtime that isn't Node, and the alerts that were green because they queried nothing. |
 | 8 | [**Italian compliance**](https://github.com/paakaer/cut-08-italian-compliance) | What an Italian business can lawfully send, to whom, and how to model consent so it survives an audit. |
-| 9 | [**Agentic delivery harness**](https://github.com/paakaer/cut-09-agentic-delivery) | How one person ships and operates the whole system: a milestone in, one reviewable branch out. |
+| 9 | [**Agentic delivery harness**](https://github.com/paakaer/cut-09-agentic-delivery) | How one person shipped and operated the whole system: a milestone in, one reviewable branch out. |
 | 10 | [**WhatsApp ordering agent**](https://github.com/paakaer/cut-10-whatsapp-agent) | Claude takes orders over tools on the real commerce schema: it never prices anything, can't confirm for the customer, and hands off to a person. |
 | 11 | [**Handwritten pages to data**](https://github.com/paakaer/cut-11-document-pipeline) | Python, FastAPI and React: photographed order-book pages become checked records, with accuracy and cost per page measured for each model. |
 
