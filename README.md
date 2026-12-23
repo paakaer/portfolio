@@ -40,5 +40,6 @@ MIT licensed.
 
 ## Contact
 
+- Email — [info@albertogoe.com](mailto:info@albertogoe.com)
 - Website — [albertogoe.com](https://albertogoe.com)
 - Freelancermap — [profile](https://www.freelancermap.com/profile/full-stack-software-developer-und-it-consultant-356756)
