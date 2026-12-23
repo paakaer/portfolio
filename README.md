@@ -40,6 +40,5 @@ MIT licensed.
 
 ## Contact
 
-- Email — `<email>`
-- Malt — `<Malt profile URL>`
-- Freelancermap — `<Freelancermap profile URL>`
+- Website — [albertogoe.com](https://albertogoe.com)
+- Freelancermap — [profile](https://www.freelancermap.com/profile/full-stack-software-developer-und-it-consultant-356756)
